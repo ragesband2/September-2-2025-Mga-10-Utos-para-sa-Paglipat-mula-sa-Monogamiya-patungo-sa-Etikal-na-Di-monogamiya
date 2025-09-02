@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga 10 Utos para sa Paglipat mula sa Monogamiya patungo sa Etikal na Di-monogamiya</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 28px;
+            position: relative;
+        }
+        
+        h1::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #ff6b6b, #feca57);
+            border-radius: 2px;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+            color: #555;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .commandment-row {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .commandment-row:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .details {
+            display: none;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 4px solid #ff6b6b;
+            margin-top: 15px;
+            border-radius: 0 0 8px 8px;
+        }
+        
+        .details img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 15px;
+            filter: saturate(1);
+            transition: filter 2s ease-in-out;
+        }
+        
+        .glow-text {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+            animation: glowColorChange 3s infinite alternate;
+        }
+        
+        @keyframes glowColorChange {
+            0% { color: #ff6b6b; text-shadow: 0 0 10px rgba(255, 107, 107, 0.8); }
+            33% { color: #feca57; text-shadow: 0 0 10px rgba(254, 202, 87, 0.8); }
+            66% { color: #48dbfb; text-shadow: 0 0 10px rgba(72, 219, 251, 0.8); }
+            100% { color: #ff9ff3; text-shadow: 0 0 10px rgba(255, 159, 243, 0.8); }
+        }
+        
+        .action-item {
+            margin-top: 10px;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #48dbfb;
+        }
+        
+        .mindset-section {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .final-thought {
+            background: #d4edda;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #28a745;
+            border-radius: 50%;
+            margin-right: 8px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mga 10 Utos para sa Paglipat mula sa Monogamiya patungo sa Etikal na Di-monogamiya</h1>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Utos</th>
+                        <th>Aksyon</th>
+                    </tr>
+                </thead>
+                <tbody id="commandmentsTable">
+                    <!-- Table rows will be generated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="mindset-section">
+            <h3>Pagbabago sa Pananaw:</h3>
+            <p><strong>Mula sa Galit patungo sa Ahensya:</strong> Ang iyong galit ay wasto, ngunit i-channel ito sa pagpapabuti ng sarili, hindi sa pagwasak.</p>
+            <p><strong>Etika sa Halip na Ego:</strong> Ang di-monogamiya ay nangangailangan ng radikal na katapatan. Ang pagsisinungaling sa mga kasama (o sa iyong sarili) ay nagpapatuloy ng pinsala.</p>
+            <p><strong>Pagpapahinga ay Mahalaga:</strong> Ang paglipat ay hindi tuwid. Forgiv yung iyong sarili sa mga pagkakamali. Progreso > Perpeksyon.</p>
+        </div>
+        
+        <div class="final-thought">
+            <p><strong>Huling Isip:</strong> Hindi ka "nasira" dahil gusto mo ng maraming kasama. Ikaw ay tao na humihingi ng koneksyon. Ang layunin ay hindi palitan ang sakit sa kaguluhan - ito ay bumuo ng buhay kung saan ikaw ang may kapangyarihan.</p>
+            <p>Kung ito ay nakaka-relate sa iyo, isaalang-alang ang terapiya upang ma-unpack ang mga ugat ng iyong galit. Ang isang propesyonal ay makakatulong sa iyo na mag-navigate sa mga komplikadong emosyon nang ligtas. 🌱</p>
+        </div>
+    </div>
+
+    <script>
+        const commandments = [
+            {
+                number: 1,
+                title: "Tanggaling ang Monogamiya, Hindi ang Tao",
+                action: "I-release ang presyon na 'tumigil' para sa isang kasama. Ang aking halaga ay hindi tinutukoy ng eksklusibidad.",
+                details: "Aksyon: Huwag na huwag ang mga pag-asahan ng lipunan. Piliin ang mga relasyon na tumutugma sa iyong mga halaga, hindi sa takot sa kawalan ng kaibigan."
+            },
+            {
+                number: 2,
+                title: "Piliin ang Bagong Simulan sa Halip na Galit",
+                action: "Ang mga dating kasama na nananatiling o sumisira ay walang puwang sa aking hinaharap. Piliin ang mga taong tumatawa sa iyong pag-unlad.",
+                details: "Aksyon: Putulin ang mga ugnayan sa sinuman na nakakasagabal sa iyong paglago. Palibutan mo ang iyong sarili ng mga taong ini celebrates ang iyong ebolusyon."
+            },
+            {
+                number: 3,
+                title: "Sunugin ang Tulay sa Toxins, Hindi sa Alaala",
+                action: "Kung ang isang dating kasama o ikatlong partido ay nagdadrama, putulin ang ugnayan. Ang aking kapayapaan ay hindi pinag-uusapan.",
+                details: "Aksyon: Alisin ang contact, unfollow, at iwasan ang mga trigger. Protektahan ang iyong panggagalingan ng sakit ng utak nang matindi."
+            },
+            {
+                number: 4,
+                title: "Edad Ay Bilang, Hindi Deadline",
+                action: "Ang paglipat ay hindi tungkol sa edad 30 o kahit anong bilang. Tungkol ito sa paghanda na mahalin nang tapat - maging solong o may marami.",
+                details: "Aksyon: Magpagaling sa iyong ritmo. Ang pagtakbo ay papalitan ang isang sakit sa iba."
+            },
+            {
+                number: 5,
+                title: "Pagkakasundo Lamang Kung Nagtutugma ang mga Halaga",
+                action: "Kung bumalik ang isang dating kasama, tanungin: 'Nais nila ngayon ang di-monogamiya?' Kung hindi, tanggihan. Ang aking landas ay hindi kanila na ibalik.",
+                details: "Aksyon: Magtakda ng malinaw na hangganan: 'Ako ay nakatalaga sa etikal na di-monogamiya. Kung hindi mo kayang tanggapin, hindi tayo maaaring mag-reconnect.'"
+            },
+            {
+                number: 6,
+                title: "Concubinage: Solong at Seguro Muna",
+                action: "Bilang isang solong tao, ipalaganap ang mga koneksyon nang libre. Kung may kasama, ang katapatan sa lahat ng mga kasama ay hindi pinag-uusapan - walang lihim.",
+                details: "Aksyon: Ilantad ang iyong istilo ng relasyon nang maaga. Iwasan ang mga nakatagong arrangement na nagbibigay-daan sa pagkainggit."
+            },
+            {
+                number: 7,
+                title: "Respetuhin ang Ina, Subalit Ipagtanggol ang Iyong mga Hangganan",
+                action: "Ang opinyon ng aking ina ay mahalaga, ngunit ang aking mga pagpipilian ay akin. Kung siya ay naglalait sa aking mga pangangailangan, limitahan ang pag-expose.",
+                details: "Aksyon: Sabihin: 'Narinig ko kayo, Mama, pero ako ay bumubuo ng buhay na tunay sa akin. Sana'y maaari mong suportahan iyon.'"
+            },
+            {
+                number: 8,
+                title: "Pagbuntis = Awtonomiya, Hindi Kontrol",
+                action: "Kung buntis ang isang kasama, ang katawan at mga pagpipilian nila ay kanila. Ang aking papel ay respeto, hindi pananakot.",
+                details: "Aksyon: Suportahan ang kanilang desisyon (pag-aalaga ng bata, adopsyon, aborsyon) nang walang paghuhusga. Ang iyong pagkasangkot ay opsyonal."
+            },
+            {
+                number: 9,
+                title: "Piliin ang Ulo sa Halip na Sakit ng Puso",
+                action: "Ang mga desisyong emosyonal ay nagdudulot ng mas maraming sakit. Piliin ang lohika: 'Magdaragdag ba ito ng halaga sa aking buhay sa mahabang panahon?'",
+                details: "Aksyon: Huminto bago gumawa. Tanungin: 'Ako ba ay tumatakbo mula sa sakit o bumubuo ng bagong bagay?'"
+            },
+            {
+                number: 10,
+                title: "Di-monogamiya Ay Kalayaan, Hindi Paghihiganti",
+                action: "Ako ay pumipili ng polygamiya/concubinage upang mahalin nang malawak - hindi upang 'manalo' laban sa mga dating kasama. Ang aking katuwaan ay hindi ang pagkatalo nila.",
+                details: "Aksyon: Mag-date nang may intensyon: Hanapin ang mga kasama na nagbabahagi ng iyong mga halaga. Iwasan ang paggamit ng iba upang magheal ng mga dating sugat."
+            }
+        ];
+
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH';
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Add voice selection if available
+                const voices = speechSynthesis.getVoices();
+                if (voices.length > 0) {
+                    utterance.voice = voices.find(v => v.name.includes('Filipino') || v.lang === 'tl-PH') || voices[0];
+                }
+                
+                speechSynthesis.speak(utterance);
+            }
+        }
+
+        function createCommandmentRow(commandment) {
+            return `
+                <tr class="commandment-row" data-number="${commandment.number}">
+                    <td>${commandment.number}</td>
+                    <td class="glow-text">${commandment.title}</td>
+                    <td>${commandment.action}</td>
+                </tr>
+                <tr class="details-row" style="display: none;">
+                    <td colspan="3">
+                        <div class="details">
+                            <p><strong>Detalye:</strong></p>
+                            <p>${commandment.details}</p>
+                            <img src="https://picsum.photos/seed/commandment${commandment.number}/600/300.jpg" alt="Detalye para sa ${commandment.title}" />
+                        </div>
+                    </td>
+                </tr>
+            `;
+        }
+
+        function initializeTable() {
+            const tableBody = document.getElementById('commandmentsTable');
+            commandments.forEach(cmd => {
+                tableBody.innerHTML += createCommandmentRow(cmd);
+            });
+            
+            // Add click event listeners
+            document.querySelectorAll('.commandment-row').forEach(row => {
+                row.addEventListener('click', function() {
+                    const number = this.getAttribute('data-number');
+                    const detailsRow = this.nextElementSibling;
+                    
+                    if (detailsRow.style.display === 'none') {
+                        // Close other open details first
+                        document.querySelectorAll('.details-row').forEach(dr => {
+                            dr.style.display = 'none';
+                        });
+                        
+                        // Show current details
+                        detailsRow.style.display = 'table-row';
+                        
+                        // Apply visual effects
+                        const image = detailsRow.querySelector('img');
+                        if (image) {
+                            setTimeout(() => {
+                                image.style.filter = 'saturate(2)';
+                                setTimeout(() => {
+                                    image.style.filter = 'saturate(1)';
+                                }, 2000);
+                            }, 100);
+                        }
+                        
+                        // Speak the details
+                        const cmd = commandments.find(c => c.number == number);
+                        if (cmd) {
+                            speakText(`Utos ${number}: ${cmd.title}. Detalye: ${cmd.details}`);
+                        }
+                    } else {
+                        detailsRow.style.display = 'none';
+                    }
+                });
+            });
+        }
+
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', initializeTable);
+    </script>
+</body>
+</html>
